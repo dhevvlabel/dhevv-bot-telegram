@@ -1,0 +1,14 @@
+{
+  "name": "dhevv-bot-telegram",
+  "version": "1.0.0",
+  "description": "Bot Telegram Dhevv Premium Store",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "dotenv": "^16.4.5",
+    "grammy": "^1.21.1"
+  }
+}
